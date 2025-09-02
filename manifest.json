@@ -1,0 +1,9 @@
+{
+  "name": "Mood Calendar",
+  "short_name": "MoodCal",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": []
+}
